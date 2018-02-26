@@ -10,5 +10,5 @@ Token issuance procedure (WIP):
 
 * Token is deployed, owner gets 1B ZIPT
 * Ecosystem 40% is assigned to time lock contracts of length:
-** X% released in Y days
-** Z% released in B days
+* * X% released in Y days
+* * Z% released in B days
